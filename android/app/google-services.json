@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "204661539726",
+    "project_id": "first-demo-30ce3",
+    "storage_bucket": "first-demo-30ce3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:204661539726:android:6b520ed0efb1c156411adf",
+        "android_client_info": {
+          "package_name": "com.example.first_demo_fairbase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFIIs263pRmzWR-f0YEhTa-o20mHCeevY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
